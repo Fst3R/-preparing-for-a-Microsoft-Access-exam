@@ -1,4 +1,5 @@
 # Microsoft Access Exam Preparation 🎓
+# Важно: сделанно при проддержке Astra 6.3 в целях проверки эффективности и результативности работы.
 
 🇬🇧 **EN:** This website will help you prepare for writing queries on the Microsoft Access exam.  
 🇷🇺 **RU:** Данный сайт поможет вам подготовиться к выполнению запросов на экзамене по Microsoft Access.
