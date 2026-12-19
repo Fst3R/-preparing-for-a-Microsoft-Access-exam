@@ -3,6 +3,8 @@
 🇬🇧 **EN:** This website will help you prepare for writing queries on the Microsoft Access exam.  
 🇷🇺 **RU:** Данный сайт поможет вам подготовиться к выполнению запросов на экзамене по Microsoft Access.
 
+https://fst3r.github.io/-preparing-for-a-Microsoft-Access-exam/ - начать
+
 ---
 
 ## 📌 О проекте / About
